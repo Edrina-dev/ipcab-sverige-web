@@ -5,7 +5,7 @@
  *
  * Miljövariabler (Cloudflare → Workers & Pages → ipcab-sverige-web → Settings → Variables and Secrets):
  *   RESEND_API_KEY  (secret)  API-nyckel från Resend
- *   CONTACT_TO                Mottagare, t.ex. ipcab@ipcab.org
+ *   CONTACT_TO                Mottagare, t.ex. runo@ipcabsverige.com
  *   CONTACT_FROM              Avsändare på en domän verifierad i Resend,
  *                             t.ex. "Ipcab webbformulär <webb@ipcabsverige.com>"
  */

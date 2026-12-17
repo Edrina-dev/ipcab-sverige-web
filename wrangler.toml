@@ -10,6 +10,6 @@ binding = "ASSETS"
 enabled = true
 
 [vars]
-CONTACT_TO = "ipcab@ipcab.org"
+CONTACT_TO = "runo@ipcabsverige.com"
 CONTACT_FROM = "Ipcab webbformulär <webb@ipcabsverige.com>"
 # RESEND_API_KEY sätts som secret:  npx wrangler secret put RESEND_API_KEY
