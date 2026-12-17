@@ -1,9 +1,9 @@
 /**
- * Cloudflare Pages Function: POST /api/contact
+ * Hanterar POST /api/contact (anropas från src/index.js)
  *
  * Tar emot kontaktformuläret och skickar det som e-post via Resend (https://resend.com).
  *
- * Miljövariabler (Cloudflare Pages → Settings → Variables and Secrets):
+ * Miljövariabler (Cloudflare → Workers & Pages → ipcab-sverige-web → Settings → Variables and Secrets):
  *   RESEND_API_KEY  (secret)  API-nyckel från Resend
  *   CONTACT_TO                Mottagare, t.ex. ipcab@ipcab.org
  *   CONTACT_FROM              Avsändare på en domän verifierad i Resend,
@@ -23,7 +23,7 @@ function escapeHtml(s) {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
-export async function onRequestPost({ request, env }) {
+export async function handleContact(request, env) {
   const wantsJson = (request.headers.get("accept") || "").includes("application/json");
   const done = (ok, error, status) =>
     wantsJson
@@ -83,8 +83,4 @@ export async function onRequestPost({ request, env }) {
     return done(false, "Kunde inte skicka e-post", 502);
   }
   return done(true);
-}
-
-export function onRequest() {
-  return json({ ok: false, error: "Method not allowed" }, 405);
 }
