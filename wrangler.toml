@@ -1,0 +1,15 @@
+name = "ipcab-sverige-web"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[observability]
+enabled = true
+
+[vars]
+CONTACT_TO = "ipcab@ipcab.org"
+CONTACT_FROM = "Ipcab webbformulär <webb@ipcabsverige.com>"
+# RESEND_API_KEY sätts som secret:  npx wrangler secret put RESEND_API_KEY

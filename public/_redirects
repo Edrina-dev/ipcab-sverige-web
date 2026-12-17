@@ -1,0 +1,6 @@
+# Gamla IIS/ASP.NET-adresser -> nya startsidan
+/default.aspx   /   301
+/Default.aspx   /   301
+/index.aspx     /   301
+/index.html     /   301
+/17/1/*         /   301
